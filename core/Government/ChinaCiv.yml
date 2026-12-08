@@ -1,0 +1,34 @@
+---
+title: ChinaCiv Chinese City Statistics
+homepage: https://chinaciv.ai/data/
+category: Government
+description: Official statistics for 339 Chinese cities (GDP and its three sectors, population, income, budget revenue, retail sales), one row per city. Every figure carries its year, unit and a link to the government statistical bulletin or yearbook it was read from; each cell was re-read against a saved copy of that page, and figures that could not be checked are left blank rather than estimated. Available as CSV, JSON and a static API.
+version: 1.0.0
+keywords: China, cities, GDP, population, income, official statistics, statistical bulletins, open data
+temporal: 2020-2025
+spatial: China
+access_level: public
+copyrights: CC BY 4.0
+accrual_periodicity: irregular
+specification:
+data_quality: true
+data_dictionary: https://chinaciv.ai/data/cities-README.txt
+language: zh, en
+license: https://creativecommons.org/licenses/by/4.0/
+publisher:
+  - name: ChinaCiv
+    web: https://chinaciv.ai/
+organization:
+  - name: ChinaCiv
+    web: https://chinaciv.ai/
+issued_time: 2026.12
+sources:
+  - name: Cities CSV
+    access_url: https://chinaciv.ai/data/cities.csv
+  - name: Cities JSON
+    access_url: https://chinaciv.ai/data/cities-open.json
+  - name: Static API index
+    access_url: https://chinaciv.ai/api/v1/index.json
+references:
+  - title: Source code
+    reference: https://github.com/ChinaCivAI/chinaciv
